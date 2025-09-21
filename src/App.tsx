@@ -1,11 +1,20 @@
 import { useState } from "react";
-import Square from "./components/Square";
+import Board from "./components/Board";
 import "./App.css";
 
 function App() {
+  const [squares, setSquares] = useState<(string | null)[]>(Array(9).fill(null));
+  const [xIsNext, setXIsNext] = useState(true);
+
+  function handlePlay(nextSquares: (string | null)[]) {
+    setSquares(nextSquares);
+    setXIsNext(!xIsNext);
+  }
+
   return (
     <>
-      <Square value="X" onSquareClick={() => {}} />
+      {/* New Board test */}
+      <Board xIsNext={xIsNext} squares={squares} onPlay={handlePlay} />
     </>
   );
 }
