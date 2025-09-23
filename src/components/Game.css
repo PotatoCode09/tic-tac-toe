@@ -1,0 +1,10 @@
+.move-button{
+    font-size : 10px;
+}
+
+.game{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
