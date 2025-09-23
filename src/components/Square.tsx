@@ -1,4 +1,4 @@
-import "./Square.css";
+import "./styles/Square.css";
 
 interface Props {
   value: string | null;

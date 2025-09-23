@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import Board from "./Board";
-import "./Game.css";
+import "./styles/Game.css";
 
 interface GameState {
   history: (string | null)[][];
@@ -42,7 +42,7 @@ export default function Game() {
       <div className="game-board">
         <Board xIsNext={xIsNext} squares={currentSquares} onPlay={handlePlay} />
       </div>
-      <div className="game-info">"
+      <div className="game-info">
         <ol>{moves}</ol>
       </div>
     </div>
