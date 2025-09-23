@@ -1,0 +1,16 @@
+.move-button{
+    font-size : 10px;
+    height: 50px;
+    width: 175px;
+    margin-bottom: 10px;
+}
+
+.game{
+    display: flex;
+}
+
+.game-info{
+    margin: 50px;
+    max-height: 350px;
+    overflow-y: auto
+}
