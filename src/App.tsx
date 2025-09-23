@@ -5,7 +5,10 @@ import "./App.css";
 function App() {
   return (
     <>
-      <Game />
+      <h1 className="app-title"> Tic Tac Toe </h1>
+      <div className="game-container">
+        <Game />
+      </div>      
     </>
   );
 }

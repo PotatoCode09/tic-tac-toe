@@ -1,6 +1,6 @@
 import Square from "./Square";
 import calculateWinner from "../utils/calculateWinner.ts";
-import "./Board.css";
+import "./styles/Board.css";
 
 interface Props {
   xIsNext: boolean;
@@ -24,8 +24,8 @@ function Board({ xIsNext, squares, onPlay }: Props) {
 
   return (
     <>
-      <div className="board">
-        <div className="status">{status}</div>
+    <div className="status">{status}</div>
+      <div className="board">    
         <div className="board-row">
           <Square value={squares[0]} onSquareClick={() => handleClick(0)} />
           <Square value={squares[1]} onSquareClick={() => handleClick(1)} />
