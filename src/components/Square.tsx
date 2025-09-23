@@ -1,3 +1,5 @@
+import "./Square.css";
+
 interface Props {
   value: string | null;
   onSquareClick: () => void;
